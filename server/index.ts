@@ -62,6 +62,12 @@ function isAdminAuthorized(req: express.Request): boolean {
 }
 
 const app = express();
+
+// Site closed: refuse every API call before it reaches the old handlers below.
+app.use('/api', (_req, res) => {
+  res.status(403).json({ error: 'Access denied' });
+});
+
 app.use(express.json({ limit: '100kb' }));
 
 app.post('/api/inquiries', (req, res) => {

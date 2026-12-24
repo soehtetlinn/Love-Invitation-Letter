@@ -1,17 +1,10 @@
 import {StrictMode} from 'react';
 import {createRoot} from 'react-dom/client';
-import {BrowserRouter, Routes, Route} from 'react-router-dom';
-import App from './App.tsx';
-import {AdminPage} from './pages/AdminPage.tsx';
-import './index.css';
+import {GoodbyePage} from './GoodbyePage.tsx';
 
+// The old app is no longer imported, so none of its content ships in the build.
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <BrowserRouter>
-      <Routes>
-        <Route path="/" element={<App />} />
-        <Route path="/admin" element={<AdminPage />} />
-      </Routes>
-    </BrowserRouter>
+    <GoodbyePage />
   </StrictMode>,
 );

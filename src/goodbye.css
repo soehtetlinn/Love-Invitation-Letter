@@ -1,0 +1,63 @@
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #1f100a;
+  color: #f3e6d6;
+  font-family: 'Padauk', 'Noto Sans Myanmar', 'Pyidaungsu', 'Myanmar Text', sans-serif;
+}
+
+.goodbye {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 48px 24px;
+}
+
+.goodbye__inner {
+  width: 100%;
+  max-width: 30rem;
+  text-align: center;
+}
+
+.goodbye__art {
+  display: block;
+  width: 132px;
+  height: auto;
+  margin: 0 auto 32px;
+}
+
+.goodbye h1 {
+  margin: 0 0 20px;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.7;
+}
+
+.goodbye p {
+  margin: 0 0 8px;
+  font-size: 1.125rem;
+  line-height: 2;
+  text-wrap: balance;
+}
+
+.goodbye .goodbye__closed {
+  margin-top: 36px;
+  padding-top: 24px;
+  border-top: 1px solid #4a2e1f;
+  color: #c4a98d;
+  font-size: 1rem;
+}
+
+.goodbye__closed span {
+  display: block;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
